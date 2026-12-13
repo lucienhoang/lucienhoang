@@ -7,11 +7,11 @@ I enjoy turning small everyday frustrations into simple software.
 <!--LANG-STATS-START-->
 | Language | Percentage |
 |---|---|
-| PHP | 37.1% |
-| Python | 22.0% |
-| Dart | 15.3% |
-| C++ | 12.0% |
+| PHP | 36.9% |
+| Python | 22.4% |
+| Dart | 15.2% |
+| C++ | 11.9% |
 | CSS | 3.5% |
-| HTML | 2.9% |
-| TypeScript | 2.8% |
+| HTML | 2.8% |
+| TypeScript | 2.7% |
 <!--LANG-STATS-END-->
